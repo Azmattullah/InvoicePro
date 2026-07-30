@@ -1,0 +1,7 @@
+{
+    "name": "CurrencyLangueage",
+    "version": "1.0.0",
+    "description": "Multi-currency support, Dynamic translations (EN, ES, FR, PT), and Dark/Light mode.",
+    "author": "InvoicePro",
+    "is_active": false
+}

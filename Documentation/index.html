@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InvoicePro - Documentation</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <aside class="sidebar">
+        <h2>InvoicePro</h2>
+        <nav>
+            <ul>
+                <li><a href="#introduction" class="active">Introduction</a></li>
+                <li><a href="#requirements">Requirements</a></li>
+                <li><a href="#installation">Installation</a></li>
+                <li><a href="#configuration">Configuration</a></li>
+                <li><a href="#admin-features">Admin Features</a></li>
+                <li><a href="#user-features">User Features</a></li>
+                <li><a href="#troubleshooting">Troubleshooting</a></li>
+                <li><a href="mailto:support@stackful.dev">Support</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main class="content">
+        <section id="introduction">
+            <h1>Introduction</h1>
+            <p>Welcome to <strong>InvoicePro - Ultimate Laravel Invoicing & SaaS Platform</strong>. This documentation is designed to help you get started with the platform, from installation to advanced configuration.</p>
+            <p>InvoicePro is built using Laravel 12 and Tailwind CSS v4, offering a modern, secure, and highly scalable solution for your invoicing needs.</p>
+            <div class="note">
+                <strong>First Step:</strong> We recommend reading the requirements section before proceeding with the installation.
+            </div>
+        </section>
+
+        <section id="requirements">
+            <h2>System Requirements</h2>
+            <p>To run InvoicePro efficiently, your server should meet the following minimum requirements:</p>
+            <ul>
+                <li><strong>PHP:</strong> 8.2 or higher</li>
+                <li><strong>Web Server:</strong> Apache or Nginx</li>
+                <li><strong>Database:</strong> MySQL 8.0+ or MariaDB 10.4+</li>
+                <li><strong>PHP Extensions:</strong> BCMath, Ctype, Fileinfo, JSON, Mbstring, OpenSSL, PDO, Tokenizer, XML, GD, Intl</li>
+                <li><strong>Memory Limit:</strong> 256MB+</li>
+            </ul>
+        </section>
+
+        <section id="installation">
+            <h2>Installation Guide</h2>
+            <h3>Step 1: Upload Files</h3>
+            <p>Extract the main zip file and upload the contents to your server's root directory or a subdirectory.</p>
+
+            <h3>Step 2: Web Installer</h3>
+            <p>Navigate to your site URL (e.g., <code>https://yourdomain.com</code>). InvoicePro comes with a built-in web installer that will guide you through:</p>
+            <ul>
+                <li><strong>Environment Check:</strong> Verifying server requirements.</li>
+                <li><strong>Permissions:</strong> Ensuring directories are writable.</li>
+                <li><strong>Database Setup:</strong> Entering your database credentials.</li>
+                <li><strong>Admin Account:</strong> Creating your super-administrator account.</li>
+            </ul>
+
+            <h3>Step 3: Post-Installation</h3>
+            <p>After the installer completes, the <code>.env</code> file will be automatically generated. You should then secure your <code>.env</code> file and remove any installation specific files if prompted.</p>
+        </section>
+
+        <section id="configuration">
+            <h2>Configuration</h2>
+            <h3>SMTP Settings</h3>
+            <p>To send emails (invoices, auth emails), navigate to <strong>Admin > System Settings > SMTP Settings</strong>. Configure your provider (Mailtrap, SendGrid, Gmail, etc.).</p>
+            
+            <h3>Payment Gateways</h3>
+            <p>InvoicePro supports 10+ payment gateways. Go to <strong>Admin > Payment Settings</strong> to configure global keys for SaaS subscriptions. Users can also configure their own keys in their respective dashboards.</p>
+        </section>
+
+        <section id="admin-features">
+            <h2>Admin Features</h2>
+            <ul>
+                <li><strong>User Management:</strong> Manage all users, view their activity, and suspend accounts if needed.</li>
+                <li><strong>Plan Management:</strong> Create subscription plans with custom limits and pricing.</li>
+                <li><strong>Dynamic Pages:</strong> Use the built-in CMS to manage About, Terms, and Privacy pages.</li>
+                <li><strong>System Diagnostics:</strong> Monitor the health of your application and clear caches easily.</li>
+                <li><strong>Branding:</strong> Update site logo, favicon, and name directly from the panel.</li>
+            </ul>
+        </section>
+
+        <section id="user-features">
+            <h2>User Features</h2>
+            <ul>
+                <li><strong>Dashboard:</strong> A comprehensive overview of invoices, clients, and revenue.</li>
+                <li><strong>Invoice Management:</strong> Create professional invoices with customizable items, taxes, and discounts.</li>
+                <li><strong>Client CRM:</strong> Store client details and track their payment history.</li>
+                <li><strong>Custom Branding:</strong> Users can add their own logo to the invoices they generate.</li>
+                <li><strong>Payment Tracking:</strong> Monitor which invoices are paid, pending, or overdue.</li>
+                <li><strong>Digital Products:</strong> Sell digital goods with automated delivery and secure download links.</li>
+                <li><strong>Refund Requests:</strong> Handle client refund requests with a structured approval workflow.</li>
+                <li><strong>Language & Currency:</strong> Switch between multiple languages and currencies for a localized experience.</li>
+            </ul>
+        </section>
+
+        <section id="troubleshooting">
+            <h2>Troubleshooting</h2>
+            <div class="warning">
+                <strong>Common Issues:</strong> Most issues are related to file permissions or incorrect <code>.env</code> settings.
+            </div>
+            <h3>500 Internal Server Error</h3>
+            <p>Ensure the <code>storage</code> and <code>bootstrap/cache</code> directories are writable (chmod 775 or 777).</p>
+            
+            <h3>Emails Not Sending</h3>
+            <p>Double-check your SMTP credentials. Use a tool like Mailtrap to verify if your server can connect to external SMTP servers.</p>
+        </section>
+
+        <section id="support">
+            <h2>Support</h2>
+            <p>If you encounter any issues not covered here, please contact us via our support channel on CodeStar/Codecanyon.</p>
+            <p>Thank you for choosing InvoicePro!</p>
+        </section>
+    </main>
+
+    <script>
+        // Simple navigation highlight script
+        const links = document.querySelectorAll('.sidebar nav a');
+        const sections = document.querySelectorAll('section');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= (sectionTop - 100)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            links.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').includes(current)) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
