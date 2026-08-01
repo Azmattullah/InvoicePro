@@ -1,4 +1,4 @@
-# InvoicePro - Ultimate Laravel Invoicing & SaaS Platform
+# InvoicePro - Ultimate Invoicing & SaaS Platform
 
 ![InvoicePro Logo](Documentation/assets/images/logo.png)
 
@@ -57,7 +57,4 @@ For detailed instructions, troubleshooting, and configuration guides, please ref
 - **Architecture**: Event-Driven, Queueable, and Service-Oriented (Laravel 12)
 - **Automation**: Model-level Observers for Inventory Integrity
 
----
 
-## 📞 Support & License
-For support, please contact us through your CodeStar/Codecanyon account. Use of this software is subject to the terms of your purchased license.
