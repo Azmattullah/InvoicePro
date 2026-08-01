@@ -7,7 +7,7 @@ on:
 
 env:
   AWS_REGION: ${{ secrets.AWS_REGION }}
-  ECR_REPOSITORY: 097853039675.dkr.ecr.ap-south-1.amazonaws.com/invoicepro
+  ECR_REPOSITORY: 097853039675.dkr.ecr.ap-south-2.amazonaws.com/invoicepro
 
 jobs:
   docker:
