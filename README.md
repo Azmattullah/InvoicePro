@@ -57,4 +57,4 @@ For detailed instructions, troubleshooting, and configuration guides, please ref
 - **Architecture**: Event-Driven, Queueable, and Service-Oriented (Laravel 12)
 - **Automation**: Model-level Observers for Inventory Integrity
 
-
+---
